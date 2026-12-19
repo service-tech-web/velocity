@@ -1,0 +1,49 @@
+/* Inner pages: hero, section spacing and headings */
+
+.pg-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 56px 0 64px;
+}
+.pg-hero h2 {
+  font-size: clamp(50px, 7.6vw, 108px);
+  line-height: 0.92;
+  margin: 22px 0 28px;
+}
+.pg-hero h2 em {
+  font-style: normal;
+  color: var(--red);
+}
+.pg-hero p {
+  max-width: 520px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #d9d8d1;
+  margin: 0;
+}
+.pg-hero figure {
+  margin: 0;
+}
+.pg-hero img {
+  width: 100%;
+  aspect-ratio: 1.3;
+  object-fit: cover;
+}
+.pgsec {
+  padding: 64px 0 72px;
+}
+.pgh {
+  margin: 22px 0 48px;
+}
+.note {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--grey);
+  margin: 34px 0 0;
+  max-width: 640px;
+}
+.pgsec--flush {
+  padding-top: 0;
+}

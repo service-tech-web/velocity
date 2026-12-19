@@ -1,0 +1,59 @@
+/* History page: model chapters and spec lists */
+
+.chap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 56px 0;
+  border-top: 1px solid var(--rule);
+}
+.chap .yr {
+  font-family: var(--head);
+  font-size: clamp(64px, 9vw, 124px);
+  color: var(--red);
+  line-height: 0.9;
+  font-weight: 600;
+}
+.chap h3 {
+  font-size: clamp(30px, 3.6vw, 48px);
+  margin: 10px 0 20px;
+  line-height: 1;
+}
+.chap p {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--grey);
+  max-width: 470px;
+  margin: 0 0 14px;
+}
+.specs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  align-self: center;
+  border-top: 1px solid var(--rule);
+}
+.specs li {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 13px;
+}
+.specs span {
+  color: var(--grey);
+}
+.specs b {
+  font-weight: 500;
+  text-align: right;
+}
+.specs.d {
+  border-color: var(--rule-d);
+}
+.specs.d li {
+  border-color: var(--rule-d);
+}
+.specs.d span {
+  color: #a9a8a1;
+}

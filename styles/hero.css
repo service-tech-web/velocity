@@ -1,0 +1,101 @@
+/* Home page hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.18fr;
+  gap: 48px;
+  padding: 36px 0 40px;
+}
+.hero .eyebrow {
+  color: #c9c8c1;
+  font-size: 11px;
+  margin-bottom: 22px;
+}
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  height: 0;
+  min-height: 100%;
+}
+h1 {
+  font-size: clamp(58px, 9vw, 132px);
+  line-height: 0.88;
+  font-weight: 600;
+}
+.accent {
+  display: block;
+  color: var(--red);
+  font-size: clamp(40px, 5.4vw, 78px);
+  line-height: 0.95;
+  margin-top: 14px;
+  font-weight: 600;
+}
+.lead {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #f1f0e9;
+  margin: 30px 0 28px;
+  max-width: 340px;
+}
+.btn-r {
+  display: inline-flex;
+  align-items: center;
+  gap: 60px;
+  align-self: flex-start;
+  margin-top: auto;
+  background: var(--red);
+  color: #fff;
+  padding: 17px 22px;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+.btn-r:hover {
+  background: #c92c20;
+}
+.hero figure {
+  margin: 0;
+  padding-top: 16px;
+}
+.hero figure img {
+  width: 100%;
+  aspect-ratio: 1.265;
+  object-fit: cover;
+  object-position: 60% 55%;
+}
+.cap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  margin-top: 22px;
+}
+.cap small {
+  font-size: 9.5px;
+  color: #9d9c95;
+  letter-spacing: 0.03em;
+}
+.cap strong {
+  display: block;
+  font-family: var(--head);
+  font-size: 31px;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin: 6px 0 8px;
+}
+.cap em {
+  font-style: normal;
+  font-size: 10.5px;
+  color: #a9a8a1;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.cap p {
+  margin: 0;
+  font-size: 10px;
+  color: #a9a8a1;
+  align-self: end;
+}
+.hero-end {
+  border-top: 1px solid var(--rule-d);
+  height: 34px;
+}

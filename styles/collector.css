@@ -1,0 +1,59 @@
+/* Collector page: price table and Homage cards */
+
+.tbl-wrap {
+  overflow-x: auto;
+}
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 560px;
+}
+.tbl th {
+  text-align: left;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--grey);
+  font-weight: 400;
+  padding: 0 0 14px;
+  border-bottom: 1px solid var(--rule);
+}
+.tbl td {
+  padding: 22px 24px 22px 0;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--head);
+  font-size: clamp(20px, 2.4vw, 30px);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.tbl td:last-child {
+  color: var(--red);
+}
+.lead2 {
+  max-width: 620px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #d9d8d1;
+  margin: 0 0 44px;
+}
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.card {
+  border: 1px solid var(--rule-d);
+  padding: 34px;
+}
+.card .n {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.card h3 {
+  font-size: clamp(44px, 5vw, 68px);
+  margin: 8px 0 26px;
+  line-height: 0.95;
+}

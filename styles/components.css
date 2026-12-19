@@ -1,0 +1,35 @@
+/* Shared components: call-to-action band and white button */
+
+.cta-band__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 34px;
+  padding-bottom: 34px;
+}
+.cta-band__inner b {
+  font-family: var(--head);
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.btn-w {
+  display: inline-flex;
+  align-items: center;
+  gap: 50px;
+  background: #fff;
+  color: var(--ink);
+  padding: 16px 22px;
+  font-size: 12px;
+}
+.btn-w:hover {
+  background: var(--dark);
+  color: #fff;
+}
+.cta-band {
+  background: var(--red);
+  color: #fff;
+}

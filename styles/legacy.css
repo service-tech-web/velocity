@@ -1,0 +1,71 @@
+/* Home: timeline section */
+
+.legacy {
+  padding: 48px 0 60px;
+}
+.legacy h2 {
+  margin: 26px 0 56px;
+}
+.leg {
+  display: grid;
+  grid-template-columns: 0.78fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+.leg img {
+  width: 100%;
+  aspect-ratio: 1.51;
+  object-fit: cover;
+}
+.leg small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #bdbcb5;
+  margin-top: 14px;
+}
+.leg .big {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-top: 30px;
+}
+.tl {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule-d);
+}
+.tl li {
+  display: grid;
+  grid-template-columns: 136px 1fr;
+  gap: 12px;
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--rule-d);
+}
+.tl .y {
+  font-family: var(--head);
+  color: var(--red);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.tl .y.s {
+  font-size: 16px;
+  padding-top: 4px;
+}
+.tl strong {
+  display: block;
+  font-family: var(--head);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.tl span {
+  display: block;
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: #a9a8a1;
+}

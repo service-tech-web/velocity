@@ -1,0 +1,140 @@
+/* Gallery page: filters, photo grid and lightbox */
+
+.g-hero {
+  padding: 56px 0 8px;
+}
+.g-hero h2 {
+  font-size: clamp(48px, 8vw, 112px);
+  line-height: 0.92;
+  margin: 22px 0 34px;
+}
+.chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.chip {
+  background: none;
+  border: 1px solid var(--rule-d);
+  color: #fff;
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.chip:hover {
+  border-color: #fff;
+}
+.chip[aria-pressed="true"] {
+  background: var(--red);
+  border-color: var(--red);
+}
+.chip:focus-visible,
+.g-item:focus-visible,
+.lb button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.g-grid {
+  columns: 3 300px;
+  column-gap: 16px;
+  padding: 32px 0 80px;
+}
+.g-item {
+  display: block;
+  width: 100%;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  position: relative;
+  overflow: hidden;
+  background: #1b1d1b;
+  cursor: zoom-in;
+  break-inside: avoid;
+}
+.g-item img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.g-item:hover img {
+  transform: scale(1.04);
+}
+.g-item span {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  padding: 36px 16px 14px;
+  text-align: left;
+  color: #fff;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.g-item:hover span,
+.g-item:focus-visible span {
+  opacity: 1;
+}
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(10, 11, 10, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 70px;
+  flex-direction: column;
+  gap: 14px;
+}
+.lb img {
+  max-width: 100%;
+  max-height: calc(100% - 40px);
+  object-fit: contain;
+}
+.lb p {
+  margin: 0;
+  color: #c9c8c1;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.lb button {
+  position: absolute;
+  background: none;
+  border: 1px solid var(--rule-d);
+  color: #fff;
+  width: 46px;
+  height: 46px;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lb button:hover {
+  background: var(--red);
+  border-color: var(--red);
+}
+.lb-x {
+  top: max(18px, env(safe-area-inset-top));
+  right: 18px;
+}
+.lb-p {
+  left: 12px;
+  top: 50%;
+}
+.lb-n {
+  right: 12px;
+  top: 50%;
+}
+.g-hero h2 span {
+  color: var(--red);
+}

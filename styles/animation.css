@@ -1,0 +1,137 @@
+/* All motion: keyframes, scroll reveal and hover movement */
+
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes wipe {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+.nav {
+  animation: fade 0.8s both;
+}
+.hero .eyebrow {
+  animation: up 0.7s 0.1s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hero h1 {
+  animation: up 0.9s 0.2s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hero .accent {
+  animation: up 0.9s 0.45s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hero .lead {
+  animation: up 0.8s 0.7s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hero .btn-r {
+  animation: up 0.8s 0.85s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hero figure img {
+  animation: wipe 1.2s 0.25s both cubic-bezier(0.65, 0, 0.2, 1);
+}
+.hero .cap {
+  animation: up 0.8s 1s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.btn-r .arrow,
+.cta-l .arrow {
+  transition: transform 0.25s;
+}
+.btn-r:hover .arrow,
+.cta-l:hover .arrow {
+  transform: translate(3px, -3px);
+}
+.js .rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--d, 0s);
+}
+.js .rv.in {
+  opacity: 1;
+  transform: none;
+}
+.js .rw {
+  opacity: 0;
+  transform: translateY(34px);
+  transition:
+    opacity 1s ease,
+    transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.js .rw.in {
+  opacity: 1;
+  transform: none;
+}
+@keyframes settle {
+  from {
+    transform: scale(1.1);
+  }
+  to {
+    transform: none;
+  }
+}
+.pg:not([hidden]) {
+  animation: fade 0.5s both;
+}
+.pg .nav,
+.g-hero {
+  animation: fade 0.8s both;
+}
+.pg-hero .eyebrow,
+.g-hero .eyebrow {
+  animation: up 0.7s 0.1s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pg-hero h2,
+.g-hero h2 {
+  animation: up 0.9s 0.2s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pg-hero p {
+  animation: up 0.8s 0.45s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pg-hero figure {
+  overflow: hidden;
+  animation: up 1s 0.3s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pg-hero figure img {
+  animation: settle 1.8s 0.3s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.chip {
+  animation: up 0.6s both cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.chip:nth-child(1) {
+  animation-delay: 0.45s;
+}
+.chip:nth-child(2) {
+  animation-delay: 0.51s;
+}
+.chip:nth-child(3) {
+  animation-delay: 0.57s;
+}
+.chip:nth-child(4) {
+  animation-delay: 0.63s;
+}
+.chip:nth-child(5) {
+  animation-delay: 0.69s;
+}
+.chip:nth-child(6) {
+  animation-delay: 0.75s;
+}

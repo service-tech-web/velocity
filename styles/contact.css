@@ -1,0 +1,52 @@
+/* Home: contact section */
+
+.talk {
+  padding: 56px 0 52px;
+}
+.talk-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 80px;
+  margin-top: 40px;
+  align-items: start;
+}
+.talk h2 {
+  font-size: clamp(56px, 8vw, 112px);
+  line-height: 0.92;
+}
+.talk .sub {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--grey);
+  margin: 8px 0 52px;
+  max-width: 300px;
+}
+.talk small {
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+.phone {
+  display: block;
+  font-family: var(--head);
+  color: var(--red);
+  font-size: 32px;
+  font-weight: 600;
+  margin: 12px 0 26px;
+}
+.find {
+  display: grid;
+  grid-template-columns: 116px 1fr;
+  gap: 12px;
+  margin-top: 20px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.talk .foot-note {
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-top: 40px;
+}

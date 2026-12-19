@@ -1,0 +1,72 @@
+/* Top navigation and mobile menu button */
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--rule-d);
+}
+.logo {
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  position: relative;
+}
+.logo sup {
+  font-size: 8px;
+  position: absolute;
+  top: 2px;
+  margin-left: 2px;
+}
+.nav .tag {
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #bdbcb5;
+  margin-left: 56px;
+  margin-right: auto;
+}
+.links {
+  display: flex;
+  gap: 56px;
+  font-size: 13px;
+  margin-right: auto;
+  padding-right: 90px;
+}
+.links a:hover {
+  color: var(--red);
+}
+.cta-l {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  background: #eceae3;
+  color: var(--ink);
+  padding: 16px 22px;
+  font-size: 12px;
+}
+.cta-l:hover {
+  background: #fff;
+}
+.links {
+  gap: 34px;
+  padding-right: 40px;
+}
+.nav {
+  position: relative;
+  z-index: 30; /* keeps the open mobile menu above the page content */
+}
+.menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--rule-d);
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.links [aria-current] {
+  color: var(--red);
+}

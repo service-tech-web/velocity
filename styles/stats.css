@@ -1,0 +1,33 @@
+/* Red facts band */
+
+.stats {
+  background: var(--red);
+  color: #fff;
+}
+.stats .wrap {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.stat {
+  padding: 28px 0 30px 26px;
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+.stat:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+.stat b {
+  display: block;
+  font-family: var(--head);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.stat span {
+  display: block;
+  margin-top: 14px;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
